@@ -3,7 +3,7 @@ title: Notas de Lançamento OpenMandriva Lx 4.2 Beta
 description: 
 published: true
 date: 2021-09-26T20:57:22.085Z
-tags: 4.2
+tags: '4.2'
 editor: markdown
 dateCreated: 2020-03-07T17:10:54.689Z
 ---

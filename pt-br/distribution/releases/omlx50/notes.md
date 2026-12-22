@@ -3,7 +3,7 @@ title: Notas de lançamento OpenMandriva Lx 5.0
 description: 
 published: true
 date: 2024-08-29T07:47:55.753Z
-tags: 5.0
+tags: '5.0'
 editor: markdown
 dateCreated: 2022-12-26T18:06:59.977Z
 ---

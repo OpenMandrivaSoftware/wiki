@@ -3,7 +3,7 @@ title: Novidades do OpenMandriva Lx 5.0
 description: 
 published: true
 date: 2023-11-25T21:01:47.693Z
-tags: 5.0
+tags: '5.0'
 editor: markdown
 dateCreated: 2022-12-26T18:22:40.448Z
 ---

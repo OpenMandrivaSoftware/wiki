@@ -3,7 +3,7 @@ title: Errata do OpenMandriva Lx 4.2 Beta
 description: 
 published: true
 date: 2020-03-07T20:34:48.359Z
-tags: 4.2
+tags: '4.2'
 ---
 
 # Errata do OpenMandriva Lx 4.2 Beta - Problemas conhecidos

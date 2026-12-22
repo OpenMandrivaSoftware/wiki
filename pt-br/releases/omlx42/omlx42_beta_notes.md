@@ -3,7 +3,7 @@ title: Notas de Lançamento do OpenMandriva Lx 4.2 Beta
 description: 
 published: true
 date: 2020-03-07T20:38:08.891Z
-tags: 4.2
+tags: '4.2'
 ---
 
 # Notas de Lançamento OpenMandriva Lx 4.2 Beta

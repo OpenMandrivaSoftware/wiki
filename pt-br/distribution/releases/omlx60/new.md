@@ -3,7 +3,7 @@ title: OpenMandriva Lx 6.0 New
 description: 
 published: true
 date: 2025-04-20T09:42:50.458Z
-tags: 6.0
+tags: '6.0'
 editor: markdown
 dateCreated: 2025-03-10T18:36:16.131Z
 ---

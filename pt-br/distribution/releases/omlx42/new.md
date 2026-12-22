@@ -3,7 +3,7 @@ title: Novidades do OpenMandriva Lx 4.2
 description: 
 published: true
 date: 2021-12-08T01:51:32.737Z
-tags: 4.2
+tags: '4.2'
 editor: markdown
 dateCreated: 2020-02-27T16:27:56.804Z
 ---

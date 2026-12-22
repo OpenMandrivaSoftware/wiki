@@ -3,7 +3,7 @@ title: Notas de Lançamento do OpenMandriva Lx 4.2 RC
 description: 
 published: true
 date: 2021-09-26T21:00:10.750Z
-tags: 4.2
+tags: '4.2'
 editor: markdown
 dateCreated: 2020-02-27T16:20:12.172Z
 ---

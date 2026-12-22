@@ -3,7 +3,7 @@ title: OpenMandriva Lx 4.2 RC
 description: 
 published: true
 date: 2021-09-26T20:59:18.500Z
-tags: 4.2
+tags: '4.2'
 editor: markdown
 dateCreated: 2020-03-07T21:20:21.299Z
 ---

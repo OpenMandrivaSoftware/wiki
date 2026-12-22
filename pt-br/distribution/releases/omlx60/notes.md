@@ -3,7 +3,7 @@ title: Notas de lançamento OpenMandriva Lx 6.0
 description: 
 published: true
 date: 2026-04-01T09:39:21.945Z
-tags: 6.0
+tags: '6.0'
 editor: markdown
 dateCreated: 2025-03-10T19:02:54.601Z
 ---

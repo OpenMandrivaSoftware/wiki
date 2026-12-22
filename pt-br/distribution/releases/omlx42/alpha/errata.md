@@ -3,7 +3,7 @@ title: Errata do OpenMandriva Lx 4.2 Alpha
 description: 
 published: true
 date: 2021-09-26T20:55:57.359Z
-tags: 4.2
+tags: '4.2'
 editor: markdown
 dateCreated: 2020-02-27T16:13:04.324Z
 ---
